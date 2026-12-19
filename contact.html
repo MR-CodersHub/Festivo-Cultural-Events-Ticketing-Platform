@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FESTIVO · Contact Us — Enquiries, Event Support &amp; Collaborations</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/festivo-logo.jpg">
+  <meta name="description" content="Get in touch with Festivo for event enquiries, pass registration support, event organising, partnerships, and technical assistance.">
+
+  <!-- Typography: Metal Mania (Headings) + DM Sans (Default Content) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Metal+Mania&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Festivo Design System -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/contact.css">
+
+  <script>
+    try {
+      if (localStorage.getItem('festivo_theme_v1') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (_) {}
+  </script>
+</head>
+<body>
+  <div id="festivo-navbar-mount"></div>
+
+  <main id="contactMain">
+    <!-- ===================================================================
+         01. CONTACT HERO — Split Conversation Stage + Direct Desk Card
+         =================================================================== -->
+    <section class="con-hero" id="contact-hero" aria-label="Contact Festivo Hero">
+      <div class="con-hero__wrap">
+        <div class="con-hero__banner">
+          <img src="assets/images/about-volunteers.jpg" alt="" class="con-hero__bg">
+          <div class="con-hero__scrim" aria-hidden="true"></div>
+          <div class="con-hero__orbs" aria-hidden="true"><span></span><span></span></div>
+
+          <div class="con-hero__content">
+            <div class="con-hero__status">
+              <span class="con-hero__dot"></span>
+              <span>Festivo Production Desk &middot; Avg Reply &lt; 4 Hours</span>
+            </div>
+            <h1 class="con-hero__title">We&rsquo;re Just a<br><span class="split-accent--on-dark">Conversation Away.</span></h1>
+            <p class="con-hero__sub">
+              Whether you need registration help, want to launch a college fest or concert on Festivo, or have a partnership idea, our live events team is ready to help.
+            </p>
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <a href="#send-message" class="btn-festivo btn-festivo--ivory" id="heroGetInTouchBtn">
+                Send an Enquiry <i class="bi bi-arrow-down-right"></i>
+              </a>
+              <a href="tel:+919840024710" class="con-hero__reply-pill">
+                <i class="bi bi-telephone-fill"></i> +91 98400 24710
+              </a>
+            </div>
+          </div>
+
+          <div class="con-hero__desk">
+            <div class="con-hero__desk-img">
+              <img src="assets/images/about-volunteers.jpg" alt="Smiling Festivo live concierge and support coordinators assisting festival guests">
+            </div>
+            <div class="con-hero__desk-card">
+              <div>
+                <small>Direct Support Email</small>
+                <strong>hello@festivo.live</strong>
+              </div>
+              <div>
+                <small>Chennai Studio</small>
+                <strong>24 Cultural Arts Ave</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         02. HOW CAN WE HELP YOU? — Interactive 4-Option Enquiry Selector
+         =================================================================== -->
+    <section class="con-selector-sec" id="enquiry-selector">
+      <div class="festivo-container">
+        <div class="con-head-row reveal">
+          <div>
+            <div class="section-kicker">Step 01 &middot; Choose Topic</div>
+            <h2 class="section-heading">How Can We <span class="split-accent">Help You?</span></h2>
+          </div>
+          <p class="section-sub mb-0" style="max-width: 440px;">
+            Pick the enquiry track below to tailor the message form and route your note straight to the right Festivo team.
+          </p>
+        </div>
+
+        <div class="enquiry-options reveal" id="enquiryOptionsMount" role="radiogroup" aria-label="Select enquiry topic"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         03. SEND US A MESSAGE — Main Focus Light Editorial Form
+         =================================================================== -->
+    <section class="con-form-sec" id="send-message">
+      <div class="con-form-decor con-form-decor--left" aria-hidden="true"></div>
+      <div class="con-form-decor con-form-decor--right" aria-hidden="true"></div>
+
+      <div class="festivo-container">
+        <div class="con-form-shell reveal">
+          <div class="con-form-header">
+            <div>
+              <div class="section-kicker" id="formTopicKicker">General Enquiries</div>
+              <h2 class="section-heading fs-1 mb-1">Send Us <span class="split-accent">a Message</span></h2>
+              <p class="section-sub mb-0" id="formTopicHelper">
+                Ask anything about Festivo passes, upcoming venues, schedules, or attendee support.
+              </p>
+            </div>
+            <span class="con-form-badge" id="formActiveTagBadge">
+              <i class="bi bi-chat-dots-fill"></i> Topic: General Enquiries
+            </span>
+          </div>
+
+          <form id="festivoContactForm" class="con-form-grid" novalidate>
+            <div class="con-field">
+              <label for="cfName">Full Name <span class="req-star">*</span></label>
+              <input type="text" id="cfName" class="con-input" placeholder="e.g. Ananya Krishnan" required>
+              <div class="con-error" id="errCfName"></div>
+            </div>
+
+            <div class="con-field">
+              <label for="cfEmail">Email Address <span class="req-star">*</span></label>
+              <input type="email" id="cfEmail" class="con-input" placeholder="e.g. ananya@example.com" required>
+              <div class="con-error" id="errCfEmail"></div>
+            </div>
+
+            <div class="con-field">
+              <label for="cfPhone">Phone Number</label>
+              <input type="tel" id="cfPhone" class="con-input" placeholder="e.g. +91 98400 24710">
+              <div class="con-error" id="errCfPhone"></div>
+            </div>
+
+            <div class="con-field">
+              <label for="cfEnquiryType">Enquiry Type <span class="req-star">*</span></label>
+              <select id="cfEnquiryType" class="con-input" required>
+                <option value="General Enquiries">General Enquiries</option>
+                <option value="Event Registration Support">Event Registration Support</option>
+                <option value="Organising an Event">Organising an Event</option>
+                <option value="Partnerships & Collaborations">Partnerships &amp; Collaborations</option>
+              </select>
+              <div class="con-error" id="errCfEnquiryType"></div>
+            </div>
+
+            <div class="con-field con-field--full">
+              <label for="cfSubject">Subject <span class="req-star">*</span></label>
+              <input type="text" id="cfSubject" class="con-input" placeholder="Brief summary of how we can help..." required>
+              <div class="con-error" id="errCfSubject"></div>
+            </div>
+
+            <div class="con-field con-field--full">
+              <label for="cfMessage">Message <span class="req-star">*</span></label>
+              <textarea id="cfMessage" rows="5" class="con-input" placeholder="Share event names, booking codes, dates, or collaboration details..." required></textarea>
+              <div class="con-error" id="errCfMessage"></div>
+            </div>
+
+            <div class="con-field con-field--full d-flex flex-wrap justify-content-between align-items-center gap-3 pt-2">
+              <span class="small" style="color: var(--ink-muted);">
+                <i class="bi bi-shield-check festivo-accent-text me-1"></i> Fields marked <span class="req-star">*</span> are required.
+              </span>
+              <button type="submit" class="btn-festivo btn-festivo--primary">
+                Submit Message <i class="bi bi-send-fill"></i>
+              </button>
+            </div>
+          </form>
+
+          <!-- Rich Success Confirmation Box -->
+          <div id="contactSuccessBox" class="con-success d-none" role="status" aria-live="polite">
+            <div class="con-success__icon"><i class="bi bi-check-lg"></i></div>
+            <div class="section-kicker justify-content-center">Message Received</div>
+            <h3 class="con-success__title">Thank You, <span id="succSenderName">Friend</span>!</h3>
+            <p class="con-success__sub">
+              Your <strong id="succTopicName">General Enquiries</strong> message has been logged under reference <strong id="succRefCode">FST-ENQ-0000</strong>. Our Festivo team will reply at <strong id="succSenderEmail"></strong> shortly.
+            </p>
+            <button type="button" class="btn-festivo btn-festivo--outline" id="sendAnotherMsgBtn">
+              Send Another Message
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         04. WE'RE HERE TO HELP — Minimal 3-Column Contact Information Split
+         =================================================================== -->
+    <section class="con-info-sec" id="contact-info">
+      <div class="festivo-container">
+        <div class="con-head-row reveal">
+          <div>
+            <div class="section-kicker">Direct Channels</div>
+            <h2 class="section-heading">We&rsquo;re Here <span class="split-accent">to Help</span></h2>
+          </div>
+          <span class="small fw-semibold" style="color: var(--ink-muted);">Real support from our live production &amp; attendee desk</span>
+        </div>
+
+        <div class="con-info-strip reveal">
+          <div class="con-info-col">
+            <span class="con-info-col__icon"><i class="bi bi-envelope-paper-fill"></i></span>
+            <h3 class="con-info-col__title">Email Us</h3>
+            <p class="con-info-col__desc">Support, registration queries, artist pitches &amp; general enquiries.</p>
+            <a href="mailto:hello@festivo.live" class="con-info-col__link">hello@festivo.live</a>
+            <span class="small d-block mt-1" style="color: var(--ink-muted);">Press &amp; Partners: partners@festivo.live</span>
+          </div>
+
+          <div class="con-info-col">
+            <span class="con-info-col__icon"><i class="bi bi-telephone-inbound-fill"></i></span>
+            <h3 class="con-info-col__title">Call Us</h3>
+            <p class="con-info-col__desc">Direct attendee assistance during box office &amp; festival hours.</p>
+            <a href="tel:+919840024710" class="con-info-col__link">+91 98400 24710</a>
+            <span class="small d-block mt-1" style="color: var(--ink-muted);">Mon – Sun &middot; 10:00 AM – 9:00 PM IST</span>
+          </div>
+
+          <div class="con-info-col">
+            <span class="con-info-col__icon"><i class="bi bi-geo-alt-fill"></i></span>
+            <h3 class="con-info-col__title">Our Location</h3>
+            <p class="con-info-col__desc">Festivo Live Production Studio &amp; Partner Office.</p>
+            <span class="con-info-col__link">24 Cultural Arts Avenue, Anna Salai</span>
+            <span class="small d-block mt-1" style="color: var(--ink-muted);">Chennai 600002, Tamil Nadu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         04B. INTERACTIVE LOCATION MAP & BOX OFFICE DIRECTIONS
+         =================================================================== -->
+    <section class="con-map-sec" id="contact-map" aria-label="Festivo Studio Map">
+      <div class="festivo-container">
+        <div class="con-head-row reveal">
+          <div>
+            <div class="section-kicker">Visit The Studio</div>
+            <h2 class="section-title mb-0">Find Festivo HQ <span class="split-accent">on the Map</span></h2>
+          </div>
+          <p class="small mb-0" style="color: var(--ink-secondary); max-width: 420px;">
+            Walk in for media badges, campus festival group bookings, artist check-ins, and box office assistance.
+          </p>
+        </div>
+
+        <div class="con-map-grid reveal">
+          <div class="con-map-frame">
+            <iframe
+              title="Festivo Production Studio Map — 24 Cultural Arts Avenue, Anna Salai, Chennai"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=80.2480%2C13.0500%2C80.2780%2C13.0760&amp;layer=mapnik&amp;marker=13.0630%2C80.2630"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <aside class="con-map-card">
+            <div>
+              <span class="small fw-bold text-uppercase festivo-accent-text">Central Box Office &amp; Studio</span>
+              <h3 class="h3 mt-1 mb-2" style="font-family: var(--font-display);">24 Cultural Arts Avenue</h3>
+              <p class="small mb-0" style="color: var(--ink-secondary);">
+                Anna Salai Arts District, Chennai 600002, Tamil Nadu, India.
+              </p>
+              <ul class="con-map-facts">
+                <li>
+                  <i class="bi bi-train-front-fill"></i>
+                  <span><strong>Metro Access:</strong> 4-minute walk from Thousand Lights &amp; LIC Metro Stations (Blue Line).</span>
+                </li>
+                <li>
+                  <i class="bi bi-clock-fill"></i>
+                  <span><strong>Walk-In Hours:</strong> Monday – Sunday, 10:00 AM to 9:00 PM IST.</span>
+                </li>
+                <li>
+                  <i class="bi bi-p-circle-fill"></i>
+                  <span><strong>Parking &amp; Access:</strong> Step-free ramp at South Courtyard + Basement visitor bays.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="https://www.openstreetmap.org/?mlat=13.0630&amp;mlon=80.2630#map=16/13.0630/80.2630" target="_blank" rel="noopener noreferrer" class="btn-festivo btn-festivo--primary btn-sm">
+                Open Full Map <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+              <a href="faq.html" class="btn-festivo btn-festivo--outline btn-sm">Browse All FAQs</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         05. FREQUENTLY ASKED QUESTIONS — Interactive Expandable Accordion
+         =================================================================== -->
+    <section class="con-faq-sec" id="contact-faq">
+      <div class="festivo-container">
+        <div class="con-faq-grid">
+          <div class="reveal">
+            <div class="section-kicker">Quick Answers</div>
+            <h2 class="section-heading mb-3">Frequently Asked <span class="split-accent">Questions</span></h2>
+            <p class="section-sub mb-4">
+              Looking for fast answers before messaging us? Click any question to expand step-by-step details on passes, hosting, cancellations, and collaborations.
+            </p>
+            <a href="#send-message" class="btn-festivo btn-festivo--outline btn-sm">
+              Still Need Help? Ask Us <i class="bi bi-arrow-up"></i>
+            </a>
+          </div>
+
+          <div class="con-accordion reveal" id="contactFaqMount"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         06. CONNECT WITH OUR COMMUNITY — Social Media + Visual Moment Strip
+         =================================================================== -->
+    <section class="con-community-sec" id="contact-community">
+      <div class="festivo-container">
+        <div class="con-community-grid reveal">
+          <div>
+            <div class="section-kicker">Follow the Energy</div>
+            <h2 class="section-heading mb-3">The Celebration <span class="split-accent">Doesn&rsquo;t Stop Here.</span></h2>
+            <p class="section-sub mb-4">
+              Catch behind-the-scenes soundchecks, artist takeovers, audition calls, and crowd reels across our community channels.
+            </p>
+
+            <div class="con-social-links">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="con-soc-btn">
+                <i class="bi bi-instagram"></i>
+                <div><strong>Instagram</strong><small>@festivo.live</small></div>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="con-soc-btn">
+                <i class="bi bi-linkedin"></i>
+                <div><strong>LinkedIn</strong><small>Festivo Culture</small></div>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="con-soc-btn">
+                <i class="bi bi-facebook"></i>
+                <div><strong>Facebook</strong><small>/FestivoEvents</small></div>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="con-soc-btn">
+                <i class="bi bi-youtube"></i>
+                <div><strong>YouTube</strong><small>Festivo Stages</small></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="con-moment-gallery">
+            <img src="assets/images/about-volunteers.jpg" alt="Volunteers laughing together outdoors at Festivo">
+            <img src="assets/images/cat-music.jpg" alt="Live concert performance under golden lights">
+            <img src="assets/images/cat-culture.jpg" alt="Courtyard cultural celebration with percussionists">
+            <img src="assets/images/crowd-sunset.jpg" alt="Audience celebrating amidst festival confetti">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         07. OUR SUPPORT PROCESS — 4-Step Animated Horizontal Timeline
+         =================================================================== -->
+    <section class="con-process-sec" id="contact-process">
+      <div class="festivo-container">
+        <div class="con-head-row reveal">
+          <div>
+            <div class="section-kicker">Transparent Response</div>
+            <h2 class="section-heading">Our Support <span class="split-accent">Process</span></h2>
+          </div>
+          <span class="small fw-semibold" style="color: var(--ink-muted);">How your message moves from inbox to resolution</span>
+        </div>
+
+        <div class="con-timeline-wrap reveal">
+          <svg class="con-timeline-svg" viewBox="0 0 1000 60" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path class="con-timeline-path" d="M 20 30 L 980 30" stroke="currentColor" stroke-width="2.5" stroke-dasharray="10 10"/>
+          </svg>
+          <div class="con-timeline-steps" id="supportProcessMount"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         08. STILL HAVE QUESTIONS? — Bold Invitation Banner
+         =================================================================== -->
+    <section class="con-invite-sec" id="contact-invitation">
+      <div class="festivo-container">
+        <div class="con-invite-box reveal">
+          <span class="con-invite-box__pill">Ready When You Are</span>
+          <h2 class="con-invite-box__title">Every Great Experience Begins<br><span class="split-accent--on-dark">with a Conversation.</span></h2>
+          <p class="con-invite-box__sub">
+            Reach out for group ticket assistance, festival hosting consultations, or community partnerships across our live season.
+          </p>
+          <button type="button" class="btn-festivo btn-festivo--ivory" id="focusFormCtaBtn">
+            Send an Enquiry <i class="bi bi-arrow-up"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 09. COMPLETE FOOTER -->
+  <div id="festivo-footer-mount"></div>
+  <div id="festivo-modals-mount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

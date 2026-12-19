@@ -1,0 +1,346 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FESTIVO · Explore Events — Browse, Filter &amp; Discover 2026</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/festivo-logo.jpg">
+  <meta name="description" content="Explore concerts, dance competitions, theatre, cinema, fashion runways, art exhibitions, cultural fests, and tech hackathons on Festivo.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Metal+Mania&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/events.css">
+
+  <script>
+    try {
+      if (localStorage.getItem('festivo_theme_v1') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (_) {}
+  </script>
+</head>
+<body>
+  <div id="festivo-navbar-mount"></div>
+
+  <main id="eventsMain">
+    <!-- ===================================================================
+         01. EXPLORE EVENTS HERO — Extended 3-Column Dark Stage Layout
+         Left Arch Image | Centered Find Your Next Experience | Right Arch Image
+         =================================================================== -->
+    <section class="ev-hero" id="events-hero" aria-label="Explore Events Search">
+      <div class="ev-hero__wrap">
+        <div class="ev-hero__banner">
+          <img src="assets/images/concert-hands.jpg" alt="" class="ev-hero__bg-img">
+          <div class="ev-hero__glow" aria-hidden="true"></div>
+          <div class="ev-hero__ribbons" aria-hidden="true"><span></span><span></span></div>
+
+          <div class="ev-hero-thumb ev-hero-thumb--left">
+            <img src="assets/images/cat-music.jpg" alt="Live concert performance under golden stage lights">
+            <span class="ev-hero-thumb__pill"><i class="bi bi-music-note-beamed"></i> Live Music</span>
+          </div>
+
+          <div class="ev-hero-center">
+            <div class="ev-hero__top-meta">
+              <span class="ev-hero__kicker">Explore Events &middot; Season 2026</span>
+              <span class="ev-hero__count-pill"><strong id="heroEventsBadgeCount">22</strong> Live Events</span>
+            </div>
+            <h1 class="ev-hero__title">Find Your Next<br><span class="split-accent--on-dark">Experience.</span></h1>
+            <p class="ev-hero__sub">
+              Search live concerts, dance battles, theatre premieres, open-air screenings, art studios, and tech arenas across 5 cultural cities.
+            </p>
+
+            <form class="ev-hero__search" id="heroSearchForm" role="search">
+              <i class="bi bi-search"></i>
+              <input type="search" id="heroSearchInput" placeholder="Search by event name, category, or city..." aria-label="Search events by name, category, or location">
+              <button type="submit" class="ev-hero__search-btn">Find Events</button>
+            </form>
+
+            <div class="ev-hero__pills" aria-label="Quick category highlights">
+              <button type="button" class="ev-hero-pill" data-quick-cat="Music & Singing"><i class="bi bi-music-note-beamed"></i> Music</button>
+              <button type="button" class="ev-hero-pill" data-quick-cat="Dance"><i class="bi bi-stars"></i> Dance</button>
+              <button type="button" class="ev-hero-pill" data-quick-cat="Theatre & Drama"><i class="bi bi-mask"></i> Theatre</button>
+              <button type="button" class="ev-hero-pill" data-quick-cat="Cultural Events"><i class="bi bi-brightness-high"></i> Culture</button>
+              <button type="button" class="ev-hero-pill" data-quick-cat="Technical Events"><i class="bi bi-cpu"></i> Tech</button>
+            </div>
+          </div>
+
+          <div class="ev-hero-thumb ev-hero-thumb--right">
+            <img src="assets/images/cat-tech.jpg" alt="Students collaborating inside tech buildathon arena">
+            <span class="ev-hero-thumb__pill"><i class="bi bi-cpu"></i> Culture &amp; Tech</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         02. EXPLORE BY CATEGORY — Balanced 4x2 Editorial Grid
+         =================================================================== -->
+    <section class="ev-categories" id="events-categories">
+      <div class="festivo-container">
+        <div class="ev-head-row reveal">
+          <div>
+            <div class="section-kicker">8 Creative &amp; Cultural Worlds</div>
+            <h2 class="section-heading">Explore by <span class="split-accent">Category</span></h2>
+          </div>
+          <a href="categories.html" class="btn-festivo btn-festivo--outline btn-sm">
+            Open Categories Magazine <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="excat-grid reveal" id="exploreCategoriesMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         03. COMBINED TRENDING & SPOTLIGHT — Links Straight to Event Details
+         =================================================================== -->
+    <section class="ev-combined-spotlight" id="events-spotlight">
+      <div class="festivo-container">
+        <div class="ev-head-row reveal">
+          <div>
+            <div class="section-kicker">Curated Highlights</div>
+            <h2 class="section-heading">Trending &amp; <span class="split-accent">Spotlight Events</span></h2>
+          </div>
+          <a href="#all-events" class="btn-festivo btn-festivo--outline btn-sm">
+            Jump to Full Directory <i class="bi bi-arrow-down"></i>
+          </a>
+        </div>
+
+        <div class="ev-spot-layout reveal" id="combinedSpotlightMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         04. CENTERPIECE: FIND EVENTS YOUR WAY + ALL UPCOMING EVENTS
+         =================================================================== -->
+    <section class="ev-directory" id="all-events">
+      <div class="festivo-container">
+        <div class="ev-head-row reveal">
+          <div>
+            <div class="section-kicker">Main Event Directory</div>
+            <h2 class="section-heading">All Upcoming <span class="split-accent">Events</span></h2>
+          </div>
+
+          <div class="ev-dir-actions">
+            <button type="button" class="btn-festivo btn-festivo--outline btn-sm d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#mobileFiltersDrawer">
+              <i class="bi bi-sliders"></i> Filter Events
+            </button>
+
+            <div class="ev-sort-wrap">
+              <label for="sortEventsSelect" class="small fw-semibold me-2" style="color: var(--ink-secondary);">Sort by:</label>
+              <select id="sortEventsSelect" class="ev-select" aria-label="Sort events">
+                <option value="upcoming">Upcoming First</option>
+                <option value="recent">Recently Added</option>
+                <option value="popular">Popular</option>
+                <option value="date">Date</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="ev-workspace">
+          <aside class="ev-sidebar d-none d-lg-block" aria-label="Filter events">
+            <div id="desktopFilterPanelMount"></div>
+          </aside>
+
+          <div class="ev-results-col">
+            <div class="ev-results-bar">
+              <span id="resultsCountText" class="fw-semibold small">Showing 6 of 19 events</span>
+              <div id="activeFilterChips" class="ev-active-chips"></div>
+            </div>
+
+            <div class="ev-grid" id="eventsDirectoryMount"></div>
+            <div class="ev-pagination" id="eventsLoadMoreMount"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="offcanvas offcanvas-start festivo-drawer" tabindex="-1" id="mobileFiltersDrawer" aria-labelledby="mobileFiltersTitle">
+      <div class="offcanvas-header px-4 pt-4">
+        <h3 class="h5 fw-bold mb-0" id="mobileFiltersTitle">Find Events Your Way</h3>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close filters"></button>
+      </div>
+      <div class="offcanvas-body px-4 pb-4" id="mobileFilterPanelMount"></div>
+    </div>
+
+    <!-- ===================================================================
+         05. THIS MONTH AT FESTIVO — Balanced Left Calendar + Right Sorted Agenda
+         =================================================================== -->
+    <section class="ev-calendar-sec" id="month-calendar">
+      <div class="festivo-container">
+        <div class="ev-head-row reveal">
+          <div>
+            <div class="section-kicker">Calendar Discovery</div>
+            <h2 class="section-heading">This Month <span class="split-accent">at Festivo</span></h2>
+          </div>
+          <div class="ev-cal-nav-wrap">
+            <div class="ev-cal-nav">
+              <button type="button" class="circle-nav-btn" id="evCalPrevBtn" aria-label="Previous month">
+                <i class="bi bi-arrow-left"></i>
+              </button>
+              <span class="ev-cal-nav__label" id="evCalMonthLabel">January 2026</span>
+              <button type="button" class="circle-nav-btn" id="evCalNextBtn" aria-label="Next month">
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+            <a href="calendar.html" class="btn-festivo btn-festivo--outline btn-sm">
+              Full Calendar Page <i class="bi bi-arrow-up-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="ev-cal-grid-wrap reveal">
+          <div class="ev-cal-box">
+            <div class="ev-cal-summary">
+              <span id="evCalMonthBadge" class="ev-cal-badge">Events This Month</span>
+              <span class="small fw-semibold" style="color: var(--ink-muted);">Select highlighted dates to sort day schedule</span>
+            </div>
+            <div class="ev-cal-weekdays">
+              <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+            </div>
+            <div class="ev-cal-days" id="evCalDaysMount"></div>
+          </div>
+
+          <div class="ev-cal-day-panel" id="evCalSelectedMount"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         06. RECENTLY ADDED EVENTS — Equal 4-Column Showcase Strip
+         =================================================================== -->
+    <section class="ev-recent-sec" id="recently-added">
+      <div class="festivo-container">
+        <div class="ev-head-row reveal">
+          <div>
+            <div class="section-kicker">Freshly Published</div>
+            <h2 class="section-heading">Recently Added <span class="split-accent">Events</span></h2>
+          </div>
+          <span class="small fw-semibold" style="color: var(--ink-muted);">Latest announcements added to Season 2026</span>
+        </div>
+
+        <div class="ev-recent-grid reveal" id="recentEventsMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         07. FEATURED VENUES HOSTING SEASON 2026 — Links to Venue Detail Page
+         =================================================================== -->
+    <section class="ev-venues-sec" id="events-venues">
+      <div class="festivo-container">
+        <div class="ev-head-row reveal">
+          <div>
+            <div class="section-kicker">Across 5 Cultural Cities</div>
+            <h2 class="section-heading">Host Venues <span class="split-accent">In The Spotlight</span></h2>
+          </div>
+          <a href="venues.html" class="btn-festivo btn-festivo--outline btn-sm">
+            Explore All Venues <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="ev-venues-grid reveal" id="eventsVenuesMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         08. PASS TIERS & INSTANT GATE ENTRY — Transparent Booking Guide
+         =================================================================== -->
+    <section class="ev-passes-sec" id="events-passes">
+      <div class="festivo-container">
+        <div class="ev-head-row reveal">
+          <div>
+            <div class="section-kicker">Ticket Options &amp; Entry</div>
+            <h2 class="section-heading">Pass Tiers Built <span class="split-accent">For Every Crowd</span></h2>
+          </div>
+          <a href="booking.html" class="btn-festivo btn-festivo--primary btn-sm">
+            Book Event Passes <i class="bi bi-ticket-perforated-fill"></i>
+          </a>
+        </div>
+
+        <div class="ev-passes-grid reveal">
+          <article class="ev-pass-tier">
+            <span class="ev-pass-tier__num">01 &middot; Standard</span>
+            <h3>General Admission</h3>
+            <p>Full standing or open terrace access for concerts, dance nights, cinema screenings, and campus fests.</p>
+            <span class="ev-pass-tier__tag">1.0x Base Price · Express QR</span>
+          </article>
+          <article class="ev-pass-tier ev-pass-tier--featured">
+            <span class="ev-pass-tier__num">02 &middot; Elevated</span>
+            <h3>VIP Lounge &amp; Bay</h3>
+            <p>Dedicated front viewing zone, shade pavilion comfort, artist lounge entry, and priority welcome lane.</p>
+            <span class="ev-pass-tier__tag">1.55x Base · Priority Gate</span>
+          </article>
+          <article class="ev-pass-tier">
+            <span class="ev-pass-tier__num">03 &middot; Backstage</span>
+            <h3>All-Season Access</h3>
+            <p>Multi-day pass privileges, curated backstage soundcheck walk, and direct pass-wallet sync across events.</p>
+            <span class="ev-pass-tier__tag">2.1x Base · Full Festival</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         09. ORGANIZER CTA — Can't Find Your Event?
+         =================================================================== -->
+    <section class="ev-host-cta" id="events-host-cta">
+      <div class="festivo-container">
+        <div class="ev-host-split reveal">
+          <div class="ev-host-split__media">
+            <img src="assets/images/about-volunteers.jpg" alt="Festival organisers coordinating live event setups" loading="lazy">
+          </div>
+          <div class="ev-host-split__text">
+            <div class="section-kicker">Can't Find Your Event?</div>
+            <h2 class="section-heading mb-3">Have Something Exciting <span class="split-accent">to Organise?</span></h2>
+            <p class="section-sub mb-4">
+              Publish college fests, live concerts, indie film screenings, fashion capsules, or technical hackathons and connect with audiences across 5 cities.
+            </p>
+            <button type="button" class="btn-festivo btn-festivo--primary" data-modal-action="host">
+              Create an Event <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         10. FINAL DISCOVERY CTA
+         =================================================================== -->
+    <section class="ev-final-cta" id="events-final-cta">
+      <div class="festivo-container">
+        <div class="ev-final-box reveal">
+          <div class="ev-final-box__pill">Season 2026 Live Directory</div>
+          <h2 class="ev-final-cta__title">Every Interest Has an Event. <span class="split-accent--on-dark">Find Yours.</span></h2>
+          <p class="ev-final-cta__sub">
+            From acoustic stages to robotics arenas, reserve your place in seconds and be part of the celebration.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="#all-events" class="btn-festivo btn-festivo--ivory">
+              Explore All Events <i class="bi bi-arrow-up"></i>
+            </a>
+            <a href="calendar.html" class="btn-festivo btn-festivo--outline-light">
+              View Calendar Page <i class="bi bi-calendar3"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="festivo-footer-mount"></div>
+  <div id="festivo-modals-mount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+/* ==========================================================================
+   FESTIVO Design System Tokens
+   Typography: Metal Mania (Festival Display Headings) + DM Sans (Default Content)
+   Palette: Dark Raspberry (#861657) · Dusty Mauve (#A64253)
+            Sweet Peony (#D56AA0)    · Celadon (#BBDBB4) · Cornsilk (#FCF0CC)
+   ========================================================================== */
+
+:root {
+  /* Core 5-Color Brand Palette */
+  --brand-raspberry: #861657;
+  --brand-mauve: #A64253;
+  --brand-peony: #D56AA0;
+  --brand-celadon: #BBDBB4;
+  --brand-cornsilk: #FCF0CC;
+
+  /* Semantic Brand Tokens — Light Theme */
+  --brand-primary: #861657;
+  --brand-primary-hover: #A64253;
+  --brand-primary-deep: #5E0F3C;
+  --brand-accent: #D56AA0;
+  --brand-accent-bright: #BBDBB4;
+  --brand-dark-band: #691144;
+
+  /* Surfaces & Ink (Light) */
+  --bg-page: #FCF0CC;
+  --bg-surface: #FFFDF6;
+  --bg-soft: #EBF4E8;
+  --bg-contrast: #5E0F3C;
+  --bg-nav: rgba(252, 240, 204, 0.95);
+
+  --ink-primary: #2D1120;
+  --ink-secondary: #5E3648;
+  --ink-muted: #7C5465;
+  --ink-on-dark: #FCF0CC;
+  --ink-on-dark-muted: rgba(252, 240, 204, 0.86);
+
+  --border-subtle: rgba(134, 22, 87, 0.14);
+  --border-strong: rgba(134, 22, 87, 0.26);
+  --border-accent: rgba(213, 106, 160, 0.48);
+
+  --shadow-soft: 0 12px 32px rgba(134, 22, 87, 0.08);
+  --shadow-card: 0 20px 48px rgba(94, 15, 60, 0.14);
+
+  /* Typography System */
+  --font-heavy: 'Metal Mania', serif;
+  --font-display: 'Metal Mania', serif;
+  --font-serif-italic: 'Metal Mania', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout */
+  --container-max: 1380px;
+  --gutter: clamp(1.25rem, 3vw, 2.75rem);
+  --section-pad: clamp(3.75rem, 6vw, 5.75rem);
+  --nav-height: 72px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  --brand-primary: #D56AA0;
+  --brand-primary-hover: #BBDBB4;
+  --brand-accent: #BBDBB4;
+  --brand-accent-bright: #FCF0CC;
+
+  --bg-page: #210B17;
+  --bg-surface: #331324;
+  --bg-soft: #43182E;
+  --bg-contrast: #170710;
+  --bg-nav: rgba(33, 11, 23, 0.95);
+
+  --ink-primary: #FCF0CC;
+  --ink-secondary: #EAD8DF;
+  --ink-muted: #BBDBB4;
+
+  --border-subtle: rgba(252, 240, 204, 0.14);
+  --border-strong: rgba(187, 219, 180, 0.3);
+  --border-accent: rgba(213, 106, 160, 0.5);
+
+  --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.36);
+  --shadow-card: 0 22px 50px rgba(0, 0, 0, 0.48);
+}

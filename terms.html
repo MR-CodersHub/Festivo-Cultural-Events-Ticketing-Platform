@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FESTIVO · Terms &amp; Conditions</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/festivo-logo.jpg">
+  <meta name="description" content="Festivo Season 2026 Terms and Conditions covering digital passes, venue seating, cancellations, and event guidelines.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Metal+Mania&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/legal.css">
+
+  <script>
+    try {
+      if (localStorage.getItem('festivo_theme_v1') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (_) {}
+  </script>
+</head>
+<body>
+  <div id="festivo-navbar-mount"></div>
+
+  <main id="termsMain">
+    <section class="leg-hero" id="terms-hero">
+      <div class="leg-hero__banner">
+        <div class="leg-hero__kicker">Legal &amp; Guidelines &middot; Season 2026</div>
+        <h1 class="leg-hero__title">Terms &amp; <span class="split-accent--on-dark">Conditions</span></h1>
+        <p class="leg-hero__sub">
+          Clear platform standards ensuring smooth festival entry, respectful shared stages, and fair ticket policies for everyone.
+        </p>
+      </div>
+    </section>
+
+    <section class="leg-sec" id="terms-content">
+      <div class="festivo-container">
+        <div class="leg-grid">
+          <aside class="leg-toc">
+            <h2 class="leg-toc__title">Sections</h2>
+            <a href="#term-1">01. Pass Issuance &amp; Seats</a>
+            <a href="#term-2">02. Gate Check-In Rules</a>
+            <a href="#term-3">03. Refunds &amp; Reschedules</a>
+            <a href="#term-4">04. Organiser &amp; Artist Conduct</a>
+            <a href="#term-5">05. Support &amp; Updates</a>
+            <div class="mt-3 pt-2">
+              <a href="privacy.html" class="btn-festivo btn-festivo--outline btn-sm w-100">Read Privacy Policy</a>
+            </div>
+          </aside>
+
+          <div class="leg-cards">
+            <article class="leg-card" id="term-1">
+              <span class="leg-card__num">01 &middot; Bookings</span>
+              <h2>Digital Pass Issuance &amp; Seat Reservations</h2>
+              <p>All passes issued via Festivo include a unique FST ticket identifier, selected pass tier, and venue seat confirmation. Attendees must provide accurate pass holder names and valid email addresses during checkout.</p>
+            </article>
+            <article class="leg-card" id="term-2">
+              <span class="leg-card__num">02 &middot; Venue Entry</span>
+              <h2>Gate Check-In &amp; Valid Identification</h2>
+              <p>Venue doors typically open 45 minutes prior to showtime. Carrying a valid photo ID alongside your digital QR code ensures quick scan admission at main and VIP bays.</p>
+            </article>
+            <article class="leg-card" id="term-3">
+              <span class="leg-card__num">03 &middot; Adjustments</span>
+              <h2>Cancellations, Swaps &amp; Reschedules</h2>
+              <p>Pass swaps or eligible cancellations may be requested up to 48 hours before event start through our support desk. In the event of weather or venue schedule changes, passes transfer automatically to new dates.</p>
+            </article>
+            <article class="leg-card" id="term-4">
+              <span class="leg-card__num">04 &middot; Community Standards</span>
+              <h2>Organiser, Performer &amp; Guest Conduct</h2>
+              <p>Festivo champions inclusive, harassment-free live stages across all 5 cities. Attendees, artists, and partner guilds agree to follow safety instructions provided by venue crew and volunteers.</p>
+            </article>
+            <article class="leg-card" id="term-5">
+              <span class="leg-card__num">05 &middot; Contact</span>
+              <h2>Questions &amp; Policy Updates</h2>
+              <p class="mb-0">For clarifications or festival partnership agreements, visit <a href="contact.html" class="festivo-accent-text fw-bold text-decoration-underline">Contact Us</a> or read <a href="faq.html" class="festivo-accent-text fw-bold text-decoration-underline">FAQs</a>.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="festivo-footer-mount"></div>
+  <div id="festivo-modals-mount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => { if (window.FestivoComponents) { window.FestivoComponents.renderNavbar('terms'); window.FestivoComponents.renderFooter(); window.FestivoComponents.renderModals(); } });</script>
+</body>
+</html>

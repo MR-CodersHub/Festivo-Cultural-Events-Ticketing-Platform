@@ -1,0 +1,399 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FESTIVO — Live Festivals, Cultural Events &amp; Experiences</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/festivo-logo.jpg">
+  <meta name="description" content="Festivo unites music festivals, concerts, contemporary theatre, cultural celebrations, and art exhibitions in one refined platform.">
+
+  <!-- Typography: Metal Mania (Headings) + DM Sans (Default Content) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Metal+Mania&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 + Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Festivo Design System -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <!-- Fixed Sticky Navbar (with Light / Dark Theme Toggle) -->
+  <div id="festivo-navbar-mount"></div>
+
+  <main id="mainContent">
+    <!-- ===================================================================
+         HERO SECTION — Top FESTIVO Editorial Guide + Single Hero Box + Larger Singer
+         =================================================================== -->
+    <section class="hero-festivo" id="hero" aria-label="Festivo Featured Showcase">
+      <div class="hero-festivo__wrap">
+        <div class="hero-festivo__halo" aria-hidden="true"></div>
+
+        <!-- Top Editorial Rail Flanking the Singer's Hair & Raised Arm -->
+        <div class="hero-top-rail">
+          <div class="hero-top-rail__side">
+            <button type="button" class="hero-book-chip" data-modal-action="contact">
+              <i class="bi bi-calendar-check"></i> Book Us For Your Event
+            </button>
+            <span class="hero-top-rail__line" aria-hidden="true"></span>
+            <span class="hero-top-rail__tag">Own The Event</span>
+          </div>
+
+          <div class="hero-top-rail__center-gap">
+            <span class="hero-center-brand">FESTIVO</span>
+          </div>
+
+          <div class="hero-top-rail__side hero-top-rail__side--right">
+            <span class="hero-top-rail__tag">Keep The Memories</span>
+            <span class="hero-top-rail__line" aria-hidden="true"></span>
+            <button type="button" class="hero-book-chip" data-open-booking="music-fiesta">
+              Reserve Passes <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Single Rounded Berry-Plum Hero Box -->
+        <div class="hero-festivo__banner">
+          <div class="hero-festivo__banner-bg" aria-hidden="true">
+            <img src="assets/images/concert-hands.jpg" alt="" class="hero-festivo__crowd-bg">
+            <div class="hero-festivo__ribbons">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <span class="hero-sparkle hero-sparkle--right" aria-hidden="true">&#10022;</span>
+
+          <!-- Left Column: Tagline, Title, Interactive Vibes, CTA & Event Lovers -->
+          <div class="hero-festivo__left">
+            <div class="hero-festivo__eyebrow">Festivo · Live Culture</div>
+            <h1 class="hero-festivo__title">Where Culture<br>Comes <em>Alive</em></h1>
+            <p class="hero-festivo__desc">
+              Every live stage, concert night, theatre premiere, and cultural celebration crafted to stay with you long after the encore.
+            </p>
+
+            <!-- Interactive Hero Category Switcher -->
+            <div class="hero-vibes" id="heroVibesMount" role="group" aria-label="Preview featured event by category">
+              <button type="button" class="hero-vibe-btn is-active" data-hero-idx="0">Music</button>
+              <button type="button" class="hero-vibe-btn" data-hero-idx="1">Cultural</button>
+              <button type="button" class="hero-vibe-btn" data-hero-idx="2">Theatre</button>
+              <button type="button" class="hero-vibe-btn" data-hero-idx="3">Exhibitions</button>
+            </div>
+
+            <a href="#events" class="hero-festivo__pill-cta">
+              <span>Explore Events</span>
+              <span class="hero-festivo__pill-arrow"><i class="bi bi-arrow-right"></i></span>
+            </a>
+
+            <div class="hero-festivo__lovers">
+              <div class="hero-festivo__avatars">
+                <img src="assets/images/perf-woman.jpg" alt="Performer portrait">
+                <img src="assets/images/performer-mic.jpg" alt="Live artist portrait">
+                <img src="assets/images/perf-singer.jpg" alt="Stage vocalist portrait">
+                <img src="assets/images/perf-drums.jpg" alt="Cultural musician portrait">
+              </div>
+              <div class="hero-festivo__lovers-txt">
+                <i class="bi bi-people-fill"></i>
+                <span>Join 50K+ Event Lovers</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Center Slot Spacer inside grid -->
+          <div class="hero-festivo__center-slot" aria-hidden="true"></div>
+
+          <!-- Right Column: 3 Highlights + Interactive Featured Event Card -->
+          <div class="hero-festivo__right">
+            <div class="hero-festivo__perks">
+              <a href="#events" class="hero-festivo__perk">
+                <i class="bi bi-calendar-event"></i>
+                <span>Live<br>Events</span>
+              </a>
+              <a href="#experience" class="hero-festivo__perk">
+                <i class="bi bi-star-fill"></i>
+                <span>Premium<br>Experiences</span>
+              </a>
+              <button type="button" class="hero-festivo__perk bg-transparent border-top-0 border-bottom-0 border-start-0" data-open-booking="music-fiesta">
+                <i class="bi bi-ticket-perforated-fill"></i>
+                <span>Secure<br>Booking</span>
+              </button>
+            </div>
+
+            <div class="hero-festivo__featured-wrap">
+              <div class="hero-festivo__featured-lbl">
+                <span>Featured Event</span>
+                <span class="hero-feat-nav">
+                  <button type="button" id="heroFeatPrev" aria-label="Previous featured event"><i class="bi bi-chevron-left"></i></button>
+                  <button type="button" id="heroFeatNext" aria-label="Next featured event"><i class="bi bi-chevron-right"></i></button>
+                </span>
+              </div>
+              <div class="hero-festivo__featured-card" id="heroFeaturedCard">
+                <div class="hero-festivo__featured-img">
+                  <img src="assets/images/arena-stage.jpg" alt="Music Fiesta 2026" id="heroFeatImg">
+                </div>
+                <h3 class="hero-festivo__featured-title" id="heroFeatTitle">Music Fiesta 2026</h3>
+                <div class="hero-festivo__featured-meta">
+                  <span><i class="bi bi-calendar3"></i> <span id="heroFeatDate">Jan 24 – 26, 2026</span></span>
+                  <span><i class="bi bi-geo-alt-fill"></i> <span id="heroFeatVenue">Chennai Convention Centre</span></span>
+                </div>
+                <div class="hero-festivo__featured-foot">
+                  <button type="button" class="hero-festivo__featured-btn" id="heroFeatBtn" data-open-booking="music-fiesta">
+                    <span>Get Tickets</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </button>
+                  <div class="hero-festivo__price">
+                    <small>From</small>
+                    <strong id="heroFeatPrice">&#8377;499</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Larger Joyful Singer Cutout commanding the center & rising above box -->
+        <img src="assets/images/Joyful%20Singer%20with%20Raised%20Arm.png" alt="Joyful festival singer with microphone and raised arm" class="hero-festivo__singer">
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         02. DISCOVER THE WORLD OF EVENTS — Asymmetric 6-Category Mosaic
+         =================================================================== -->
+    <section class="sec-categories" id="categories">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">Explore By Mood</div>
+            <h2 class="section-heading">Discover the World<br><span class="split-accent">of Live Events</span></h2>
+          </div>
+          <p class="section-sub mb-0" style="max-width: 420px;">
+            Music, dance, indie cinema, fashion runways, contemporary art, and cultural celebrations — select a discipline to explore its schedule.
+          </p>
+        </div>
+
+        <div class="cat-mosaic reveal" id="categoriesMosaicMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         03. THE EVENTS EVERYONE IS TALKING ABOUT — Spotlight + Countdown
+         =================================================================== -->
+    <section class="sec-spotlight" id="events">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">Featured Event Spotlight</div>
+            <h2 class="section-heading">The Events Everyone<br><span class="split-accent">Is Talking About</span></h2>
+          </div>
+          <a href="calendar.html" class="btn-festivo btn-festivo--outline">
+            View Calendar Page <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+
+        <div class="spotlight-grid reveal">
+          <div id="spotlightMainMount"></div>
+          <div class="spotlight-rail" id="spotlightRailMount"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         04. YOUR NEXT CELEBRATION STARTS HERE — Interactive Calendar
+         =================================================================== -->
+    <section class="sec-calendar" id="calendar">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">Season Schedule</div>
+            <h2 class="section-heading">Your Next Celebration<br><span class="split-accent">Starts Here</span></h2>
+          </div>
+          <span class="small fw-semibold" style="color: var(--ink-muted);">
+            Select a date below to preview stage details &amp; book passes
+          </span>
+        </div>
+
+        <div class="cal-controls reveal">
+          <div class="pill-tabs" id="calMonthTabs" role="group" aria-label="Filter calendar by month"></div>
+          <div class="pill-tabs" id="calCatTabs" role="group" aria-label="Filter calendar by category"></div>
+        </div>
+
+        <div class="cal-dates-strip reveal" id="calDatesStrip" aria-label="Upcoming event dates"></div>
+        <div class="cal-selected-panel reveal" id="calSelectedPanel"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         05. MORE THAN JUST AN AUDIENCE — 4-Part Creative Involvement
+         =================================================================== -->
+    <section class="sec-participate" id="participate">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">Participate · Perform · Experience</div>
+            <h2 class="section-heading">More Than Just<br><span class="split-accent">an Audience</span></h2>
+          </div>
+          <p class="section-sub mb-0" style="max-width: 440px;">
+            Whether you come for the front-row atmosphere, step into open competitions, or launch your own cultural showcase, there is a place for you here.
+          </p>
+        </div>
+
+        <div class="participate-mosaic reveal" id="participateMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         06. THE FESTIVO EXPERIENCE — Flowing Horizontal Journey
+         =================================================================== -->
+    <section class="sec-experience" id="experience">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">How It Unfolds</div>
+            <h2 class="section-heading">The Festivo <span class="split-accent">Experience</span></h2>
+          </div>
+          <a href="#events" class="btn-festivo btn-festivo--outline">
+            Start Exploring <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="journey-flow reveal">
+          <svg class="journey-flow__svg" viewBox="0 0 1000 72" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path class="journey-flow__track" d="M 10 36 C 140 8, 260 64, 380 36 C 500 8, 620 64, 740 36 C 840 12, 920 52, 990 36" stroke="currentColor" stroke-width="2" opacity="0.24"/>
+            <path class="journey-flow__pulse" d="M 10 36 C 140 8, 260 64, 380 36 C 500 8, 620 64, 740 36 C 840 12, 920 52, 990 36" stroke="currentColor" stroke-width="2.5" stroke-dasharray="12 10"/>
+          </svg>
+          <div class="journey-steps" id="journeyStepsMount"></div>
+        </div>
+        <div class="journey-detail-panel reveal" id="journeyDetailMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         07. MOMENTS WORTH REMEMBERING — Irregular Editorial Photo Collage
+         =================================================================== -->
+    <section class="sec-memories" id="moments">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">Editorial Archive</div>
+            <h2 class="section-heading">Moments Worth<br><span class="split-accent">Remembering</span></h2>
+          </div>
+          <button type="button" class="btn-festivo btn-festivo--outline" data-modal-action="memories">
+            View All Memories <i class="bi bi-images"></i>
+          </button>
+        </div>
+
+        <div class="memories-collage reveal" id="memoriesCollageMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         08. NUMBERS BEHIND THE CELEBRATION — Live Platform Metrics
+         =================================================================== -->
+    <section class="sec-stats" id="stats">
+      <div class="sec-stats__bg-word" aria-hidden="true">FESTIVO</div>
+      <div class="festivo-container">
+        <div class="sec-head-row reveal" style="position: relative; z-index: 2;">
+          <div>
+            <div class="section-kicker section-kicker--light">Live Platform Figures</div>
+            <h2 class="section-heading" style="color: #FCF0CC;">Numbers Behind<br><span class="split-accent--on-dark">the Celebration</span></h2>
+          </div>
+          <p class="sec-stats__lead mb-0">
+            Real metrics derived directly from active 2026 events, stage disciplines, registered attendees, and community collectives.
+          </p>
+        </div>
+
+        <div class="stats-grid reveal" id="platformStatsMount"></div>
+        <div class="stats-summary-bar reveal" id="platformSummaryBarMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         09. BRING YOUR EVENT TO LIFE — Split Visual Organizer CTA
+         =================================================================== -->
+    <section class="sec-host" id="host">
+      <div class="festivo-container host-split">
+        <div class="host-visual reveal">
+          <img src="assets/images/backstage-rehearsal.jpg" alt="Backstage production crew and artists preparing on festival soundstage" loading="lazy">
+          <div class="host-visual__pill">
+            <i class="bi bi-broadcast me-1"></i> Creator &amp; Organizer Studio
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="section-kicker">For Organizers &amp; Collectives</div>
+          <h2 class="section-heading">Have an Event in Mind?<br><span class="split-accent">Let's Make It Happen.</span></h2>
+          <p class="section-sub">
+            From university cultural fests and acoustic showcases to independent film premieres, publish and fill your event in minutes.
+          </p>
+
+          <div class="host-pillars">
+            <div class="host-pillar">
+              <i class="bi bi-calendar2-plus"></i>
+              <div>
+                <h3 class="h6 fw-bold mb-1 sub-highlight">Create Your Event</h3>
+                <p class="small mb-0" style="color: var(--ink-secondary);">Set custom pass tiers, venue capacity, stage timings, and lineup spotlights.</p>
+              </div>
+            </div>
+            <div class="host-pillar">
+              <i class="bi bi-qr-code-scan"></i>
+              <div>
+                <h3 class="h6 fw-bold mb-1 sub-highlight">Manage Registrations</h3>
+                <p class="small mb-0" style="color: var(--ink-secondary);">Track participant check-ins, instant digital passes, and gate entry effortlessly.</p>
+              </div>
+            </div>
+            <div class="host-pillar">
+              <i class="bi bi-megaphone"></i>
+              <div>
+                <h3 class="h6 fw-bold mb-1 sub-highlight">Reach Your Audience</h3>
+                <p class="small mb-0" style="color: var(--ink-secondary);">Feature your showcase directly inside the Festivo discovery calendar and editorial feed.</p>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="btn-festivo btn-festivo--primary" data-modal-action="host">
+            Host an Event <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         10. FINAL CELEBRATION CTA — Full-Width Closing Statement
+         =================================================================== -->
+    <section class="sec-finale" id="finale">
+      <div class="festivo-container">
+        <div class="sec-finale__frame reveal">
+          <img src="assets/images/crowd-beams.jpg" alt="" class="sec-finale__bg" loading="lazy">
+          <div class="sec-finale__wash" aria-hidden="true"></div>
+          <div class="sec-finale__inner">
+            <div class="sec-finale__badge">Season 2026 &middot; Across 5 Cities</div>
+            <h2 class="sec-finale__title">The Next Big Celebration <span class="split-accent--on-dark">Could Be Yours.</span></h2>
+            <p class="sec-finale__sub">
+              Step into live concerts, dance showcases, indie film screenings, and creative gatherings curated for unforgettable shared moments.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+              <a href="calendar.html" class="btn-festivo btn-festivo--ivory">
+                Explore All Events <i class="bi bi-arrow-right"></i>
+              </a>
+              <button type="button" class="btn-festivo btn-festivo--outline-light" data-modal-action="host">
+                Host an Event
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer & Modals -->
+  <div id="festivo-footer-mount"></div>
+  <div id="festivo-modals-mount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,346 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FESTIVO · About Us — Every Celebration Has a Story</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/festivo-logo.jpg">
+  <meta name="description" content="Discover the story behind Festivo — uniting event organisers, performers, volunteers, and audiences into one vibrant celebration platform.">
+
+  <!-- Typography: Metal Mania (Headings) + DM Sans (Default Content) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Metal+Mania&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Festivo Design System -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/about.css">
+
+  <script>
+    try {
+      if (localStorage.getItem('festivo_theme_v1') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (_) {}
+  </script>
+</head>
+<body>
+  <div id="festivo-navbar-mount"></div>
+
+  <main id="aboutMain">
+    <!-- ===================================================================
+         01. ABOUT FESTIVO HERO — Full-Width, Full-Height Stage Showcase
+         =================================================================== -->
+    <section class="about-hero" id="about-hero" aria-label="About Festivo Introduction">
+      <div class="about-hero__wrap">
+        <div class="about-hero__banner">
+          <div class="about-hero__stage-glow" aria-hidden="true"></div>
+          <div class="about-hero__ribbons" aria-hidden="true">
+            <span></span><span></span>
+          </div>
+
+          <div class="about-hero__visual" aria-label="Singers, dancers, filmmakers, painters, and trophy winners representing Festivo talent">
+            <div class="about-hero__spotlight-ring" aria-hidden="true"></div>
+            <img src="assets/images/College%20Fest_%20Talent%20in%20Motion.png"
+                 alt="Ensemble of young festival singers, classical dancers, guitarists, actors, filmmakers, painters, and competition winners"
+                 class="about-hero__cutout">
+          </div>
+
+          <div class="about-hero__left">
+            <div class="about-hero__eyebrow">About Festivo &middot; Where Culture Comes Alive</div>
+            <h1 class="about-hero__title">Bringing Every<br>Celebration <span class="split-accent--on-dark">Together.</span></h1>
+            <p class="about-hero__desc">
+              Festivo is built for the electric moments that unite a campus courtyard, an acoustic hall, and a city skyline — connecting bold event organisers, fearless performers, and cheering audiences on one cultural stage.
+            </p>
+            <div class="about-hero__statement">
+              <i class="bi bi-stars"></i>
+              <span>&ldquo;Where Culture Comes Alive — a shared stage for every voice, rhythm, and story.&rdquo;</span>
+            </div>
+            <div class="d-flex flex-wrap align-items-center gap-3 mt-4">
+              <a href="events.html" class="about-hero__cta">
+                <span>Explore Events</span>
+                <span class="about-hero__cta-arrow"><i class="bi bi-arrow-right"></i></span>
+              </a>
+              <a href="#our-story" class="btn-festivo btn-festivo--outline-light">
+                Read Our Story <i class="bi bi-arrow-down"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         02. THE STORY BEHIND FESTIVO — Magazine-Style Storytelling
+         =================================================================== -->
+    <section class="about-story" id="our-story">
+      <div class="festivo-container">
+        <div class="about-story__grid">
+          <div class="about-story__visual reveal">
+            <div class="about-story__frame">
+              <img src="assets/images/cat-culture.jpg" alt="Diverse community celebrating outdoors surrounded by marigold garlands and percussion" loading="lazy">
+            </div>
+            <div class="about-story__quote-card">
+              <span class="about-story__chapter">Why We Built Festivo</span>
+              <blockquote>
+                &ldquo;Great cultural energy shouldn&rsquo;t stay hidden on scattered posters — every voice deserves an effortless stage.&rdquo;
+              </blockquote>
+            </div>
+          </div>
+
+          <div class="about-story__editorial reveal">
+            <div class="section-kicker">Chapter 01 &middot; Origin Story</div>
+            <h2 class="section-heading">The Story Behind<br><span class="split-accent">Festivo</span></h2>
+            <p class="about-story__lead">
+              Before Festivo, discovering local festivals, signing up for dance competitions, or managing college cultural showcases meant piecing together social posts, spreadsheets, and last-minute links.
+            </p>
+
+            <div class="about-story__beats">
+              <article class="story-beat">
+                <span class="story-beat__num">01</span>
+                <div>
+                  <h3 class="sub-highlight">Solving Fragmented Event Discovery</h3>
+                  <p>We noticed remarkable campus fests, theatre premieres, and indie music nights losing audiences simply because people had no unified calendar to explore what was happening nearby.</p>
+                </div>
+              </article>
+              <article class="story-beat">
+                <span class="story-beat__num">02</span>
+                <div>
+                  <h3 class="sub-highlight">Every Celebration on One Platform</h3>
+                  <p>Instead of separating music from visual arts or film screenings from fashion showcases, Festivo unites every expression under one welcoming roof.</p>
+                </div>
+              </article>
+              <article class="story-beat">
+                <span class="story-beat__num">03</span>
+                <div>
+                  <h3 class="sub-highlight">Making Participation Effortless</h3>
+                  <p>From grabbing front-row passes to signing up for solo competitions, every registration step takes seconds cleanly.</p>
+                </div>
+              </article>
+              <article class="story-beat">
+                <span class="story-beat__num">04</span>
+                <div>
+                  <h3 class="sub-highlight">Turning Talent Into Recognition</h3>
+                  <p>Festivo creates space where independent creators, student guilds, and emerging performers are spotlighted beside marquee city concerts.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         03. ONE PLATFORM. ENDLESS EXPRESSIONS. — Prominent Natural-Color Showcase
+         =================================================================== -->
+    <section class="about-expressions" id="expressions">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">Every Art Form Celebrated</div>
+            <h2 class="section-heading">One Platform.<br><span class="split-accent">Endless Expressions.</span></h2>
+          </div>
+          <p class="section-sub mb-0" style="max-width: 470px;">
+            Real voices, live choreography, theatre spotlights, indie cinema reels, runway craft, and open-air canvases — presented in their true vivid colors.
+          </p>
+        </div>
+
+        <div class="expressions-stage reveal" id="expressionsStageMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         04. WHAT MAKES FESTIVO DIFFERENT? — Numbered Editorial Principles
+         =================================================================== -->
+    <section class="about-principles" id="principles">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">Our Core Approach</div>
+            <h2 class="section-heading">What Makes Festivo<br><span class="split-accent">Different?</span></h2>
+          </div>
+          <p class="section-sub mb-0" style="max-width: 430px;">
+            Four intentional foundations shaping how audiences find joy and creators lead unforgettable experiences.
+          </p>
+        </div>
+
+        <div class="principles-sequence reveal" id="principlesMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         05. OUR MISSION & VISION — REDESIGNED Editorial Diptych Architecture
+         =================================================================== -->
+    <section class="about-mv" id="mission-vision">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">Purpose &amp; Direction</div>
+            <h2 class="section-heading">Our Mission <span class="split-accent">&amp; Vision</span></h2>
+          </div>
+          <p class="section-sub mb-0" style="max-width: 430px;">
+            Two guiding convictions driving every stage we open and every community celebration we empower.
+          </p>
+        </div>
+
+        <div class="mv-stage reveal">
+          <div class="mv-visual-rail">
+            <img src="assets/images/perf-woman.jpg" alt="Vocalist and guitarist performing live on a warmly lit stage" loading="lazy">
+            <div class="mv-visual-rail__veil"></div>
+            <div class="mv-visual-rail__content">
+              <span class="mv-tag-pill">Cultural North Star</span>
+              <h3>Real Stages. Real Voices.<br><span class="split-accent--on-dark">Shared Moments.</span></h3>
+              <div class="mv-visual-metrics">
+                <div><strong>5+ Cities</strong><span>Active cultural hubs</span></div>
+                <div><strong>8 Disciplines</strong><span>Music to fine arts</span></div>
+                <div><strong>100% Live</strong><span>Passionate audiences</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mv-panels">
+            <article class="mv-card mv-card--mission">
+              <span class="mv-card__watermark" aria-hidden="true">01</span>
+              <div class="mv-card__header">
+                <span class="mv-card__badge">01 &middot; Our Mission</span>
+                <span class="mv-card__icon"><i class="bi bi-lightning-charge-fill"></i></span>
+              </div>
+              <h3 class="mv-card__title">Simplify Discovery. <span class="split-accent--on-dark">Amplify Talent.</span></h3>
+              <p class="mv-card__copy">
+                To simplify event discovery, pass registration, and festival organisation while opening real stages for musicians, dancers, actors, filmmakers, designers, and visual artists.
+              </p>
+              <ul class="mv-card__points">
+                <li><i class="bi bi-check2-circle"></i> Instant city &amp; category discovery</li>
+                <li><i class="bi bi-check2-circle"></i> Zero-friction pass issuance</li>
+                <li><i class="bi bi-check2-circle"></i> Dedicated emerging artist spotlights</li>
+              </ul>
+            </article>
+
+            <article class="mv-card mv-card--vision">
+              <span class="mv-card__watermark" aria-hidden="true">02</span>
+              <div class="mv-card__header">
+                <span class="mv-card__badge">02 &middot; Our Vision</span>
+                <span class="mv-card__icon"><i class="bi bi-globe2"></i></span>
+              </div>
+              <h3 class="mv-card__title">Every Idea <span class="split-accent">Finds Its Audience.</span></h3>
+              <p class="mv-card__copy">
+                To become the defining cultural gathering place where every creative spark, college celebration, and fearless debut finds a crowd ready to celebrate with it.
+              </p>
+              <ul class="mv-card__points">
+                <li><i class="bi bi-check2-circle"></i> Inclusive cultural ecosystems</li>
+                <li><i class="bi bi-check2-circle"></i> Cross-city artistic collaborations</li>
+                <li><i class="bi bi-check2-circle"></i> Lifelong festival memories</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         06. THE PEOPLE BEHIND EVERY CELEBRATION — REDESIGNED Panoramic Pass Deck
+         =================================================================== -->
+    <section class="about-people" id="people">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">Human Connection</div>
+            <h2 class="section-heading">The People Behind<br><span class="split-accent">Every Celebration</span></h2>
+          </div>
+          <p class="section-sub mb-0" style="max-width: 450px;">
+            An event never comes alive from code alone — select a role pass below to meet the humans powering every Festivo stage.
+          </p>
+        </div>
+
+        <div class="people-deck reveal" id="peopleShowcaseMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         07. HOW FESTIVO BRINGS EVERYTHING TOGETHER — REDESIGNED Connected Stage Ribbon
+         =================================================================== -->
+    <section class="about-journey" id="journey">
+      <div class="festivo-container">
+        <div class="sec-head-row reveal">
+          <div>
+            <div class="section-kicker">The Connected Path</div>
+            <h2 class="section-heading">How Festivo Brings<br><span class="split-accent">Everything Together</span></h2>
+          </div>
+          <p class="section-sub mb-0" style="max-width: 420px;">
+            Four connected stages taking you seamlessly from curiosity to lifelong applause.
+          </p>
+        </div>
+
+        <div class="aj-ribbon reveal" id="aboutJourneyMount"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         08. OUR IMPACT — BEYOND THE EVENTS — REDESIGNED Architectural Stat Band
+         =================================================================== -->
+    <section class="about-impact" id="impact">
+      <div class="festivo-container">
+        <div class="impact-band reveal">
+          <div class="impact-band__watermark" aria-hidden="true">FESTIVO</div>
+          <div class="impact-band__grid">
+            <div class="impact-band__intro">
+              <div class="section-kicker section-kicker--light">Real Platform Metrics</div>
+              <h2 class="section-heading" style="color: #FCF0CC;">Our Impact &mdash;<br><span class="split-accent--on-dark">Beyond the Events</span></h2>
+              <p class="impact-band__copy">
+                Every festival hosted, student troupe registered, and community partner onboarded adds measurable momentum to local arts &amp; live entertainment.
+              </p>
+              <button type="button" class="btn-festivo btn-festivo--ivory" data-auth-mode="register">
+                Become Part of It <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+
+            <div class="impact-columns" id="aboutImpactMount"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         09. A CELEBRATION AWAITS YOU — Split Editorial Closing CTA
+         =================================================================== -->
+    <section class="about-finale" id="join-celebration">
+      <div class="festivo-container">
+        <div class="about-cta-split reveal">
+          <div class="about-cta-split__body">
+            <span class="about-finale__pill">A Celebration Awaits You</span>
+            <h2 class="about-finale__title">Your Talent. Your Passion.<br><span class="split-accent--on-dark">Your Moment.</span></h2>
+            <p class="about-finale__copy">
+              Discover live concerts and creative competitions across 5 cities, register your performance in seconds, or host your own festival on Festivo.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="events.html" class="btn-festivo btn-festivo--ivory">
+                Explore Events <i class="bi bi-arrow-right"></i>
+              </a>
+              <button type="button" class="btn-festivo btn-festivo--outline-light" data-auth-mode="register">
+                Join Festivo
+              </button>
+            </div>
+          </div>
+
+          <div class="about-cta-split__media">
+            <img src="assets/images/crowd-sunset.jpg" alt="Festival crowd celebrating with raised hands and confetti" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="festivo-footer-mount"></div>
+  <div id="festivo-modals-mount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>

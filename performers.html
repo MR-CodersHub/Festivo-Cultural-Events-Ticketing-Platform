@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FESTIVO · Performers &amp; Artists — Lineup 2026</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/festivo-logo.jpg">
+  <meta name="description" content="Meet musicians, classical dancers, theatre collectives, DJs, and creative artists lighting up Season 2026 on Festivo.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Metal+Mania&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/performers.css">
+
+  <script>
+    try {
+      if (localStorage.getItem('festivo_theme_v1') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (_) {}
+  </script>
+</head>
+<body>
+  <div id="festivo-navbar-mount"></div>
+
+  <main id="performersMain">
+    <!-- 01. Performers Hero — Dark Berry-Plum Rounded Card + Compact Reference Collage -->
+    <section class="perf-hero" id="performers-hero">
+      <div class="perf-hero__wrap">
+        <div class="perf-hero__card">
+          <img src="assets/images/concert-hands.jpg" alt="" class="perf-hero__bg">
+          <div class="perf-hero__glow" aria-hidden="true"></div>
+          <div class="perf-hero__ribbons" aria-hidden="true"><span></span><span></span></div>
+
+          <div class="perf-hero__inner">
+            <!-- Top Centered Two-Line Heading -->
+            <div class="perf-hero__head">
+              <h1 class="perf-hero__title">
+                Meet the <span class="split-accent--on-dark">Performers</span><br>Shaping Festivo
+              </h1>
+            </div>
+
+            <!-- Middle Editorial Row: Quote Left + Center Space + Rotating Explore Badge Right -->
+            <div class="perf-hero__mid">
+              <div class="perf-hero__quote-box">
+                <span class="perf-hero__qmark" aria-hidden="true">&ldquo;</span>
+                <p class="perf-hero__sub">
+                  Independent vocal headliners, classical rhythm troupes, dramatic actors, percussionists, and maker collectives lighting up Season 2026 across five live cultural cities.
+                  <span class="perf-hero__qmark-inline" aria-hidden="true">&rdquo;</span>
+                </p>
+              </div>
+
+              <div class="perf-hero__spacer" aria-hidden="true"></div>
+
+              <a href="#all-performers" class="perf-stamp-group" aria-label="Explore all performers">
+                <div class="perf-stamp__avatar">
+                  <img src="assets/images/Joyful%20Singer%20with%20Raised%20Arm.png" alt="Featured Festivo stage vocalist">
+                </div>
+                <div class="perf-stamp__ring">
+                  <svg viewBox="0 0 120 120" class="perf-stamp__svg" aria-hidden="true">
+                    <defs>
+                      <path id="perfExploreCircle" d="M 60, 60 m -43, 0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0"/>
+                    </defs>
+                    <text class="perf-stamp__text">
+                      <textPath href="#perfExploreCircle" startOffset="2%" textLength="256">
+                        EXPLORE ALL &#10022; EXPLORE ALL &#10022;
+                      </textPath>
+                    </text>
+                  </svg>
+                  <span class="perf-stamp__star" aria-hidden="true">&#10022;</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Bottom 3-Column Collage Grid (Compact Fit) -->
+            <div class="perf-collage">
+              <div class="perf-cluster perf-cluster--left">
+                <div class="perf-cluster__label">Live Acts</div>
+                <div class="perf-mini perf-mini--tint-a">
+                  <img src="assets/images/cat-music.jpg" alt="Indie band and lead vocalist performing live">
+                </div>
+                <div class="perf-mini perf-mini--tint-b">
+                  <img src="assets/images/performer-mic.jpg" alt="Live electronic and vocal performer at console">
+                </div>
+                <div class="perf-mini perf-mini--tint-c">
+                  <img src="assets/images/about-theatre.jpg" alt="Theatre repertory performers in live stage dialogue">
+                </div>
+              </div>
+
+              <div class="perf-oval-center">
+                <div class="perf-oval-card">
+                  <img src="assets/images/Joyful%20Singer%20with%20Raised%20Arm.png" alt="Radiant lead vocalist performing on Festivo main stage">
+                  <span class="perf-oval-card__badge"><strong id="perfCountBadge">8</strong> Featured Acts</span>
+                </div>
+              </div>
+
+              <div class="perf-cluster perf-cluster--right">
+                <div class="perf-mini perf-mini--tint-d">
+                  <img src="assets/images/about-art-outdoor.jpg" alt="Visual artists creating sunlit outdoor festival murals">
+                </div>
+                <div class="perf-mini perf-mini--tint-e">
+                  <img src="assets/images/cat-dance.jpg" alt="Classical and contemporary dance performers">
+                </div>
+                <div class="perf-mini perf-mini--tint-f">
+                  <img src="assets/images/cat-fashion.jpg" alt="Runway performer and couture designer showcase">
+                </div>
+                <div class="perf-cluster__year">#2026</div>
+              </div>
+            </div>
+
+            <!-- Interactive Discipline Filter Pills -->
+            <div class="perf-filter-bar">
+              <div class="perf-filter-pills" id="perfGroupTabsMount" role="group" aria-label="Filter performers by discipline"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Featured Artist Spotlight -->
+    <section class="perf-spot-sec" id="performer-spotlight">
+      <div class="festivo-container">
+        <div class="perf-head-row reveal">
+          <div>
+            <div class="section-kicker">Headline Act Focus</div>
+            <h2 class="section-heading">Featured <span class="split-accent">Artist Spotlight</span></h2>
+          </div>
+          <span class="small fw-semibold" style="color: var(--ink-muted);">Select any performer below to inspect their profile here</span>
+        </div>
+
+        <div class="perf-spotlight reveal" id="perfSpotlightMount"></div>
+      </div>
+    </section>
+
+    <!-- 03. Complete Expressive Lineup -->
+    <section class="perf-lineup-sec" id="all-performers">
+      <div class="festivo-container">
+        <div class="perf-head-row reveal">
+          <div>
+            <div class="section-kicker">Full Artist Roster</div>
+            <h2 class="section-heading">Artists Across <span class="split-accent">Every Discipline</span></h2>
+          </div>
+          <a href="booking.html" class="btn-festivo btn-festivo--outline btn-sm">
+            Reserve Pass to Watch Live <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="perf-grid reveal" id="perfGridMount"></div>
+      </div>
+    </section>
+
+    <!-- 04. Stage Craft Pillars (Cohesive Home/About Editorial Touch) -->
+    <section class="perf-pillars-sec" id="performer-craft">
+      <div class="festivo-container">
+        <div class="perf-head-row reveal">
+          <div>
+            <div class="section-kicker">Built For Live Expression</div>
+            <h2 class="section-heading">From Soundcheck <span class="split-accent">To Encore</span></h2>
+          </div>
+        </div>
+        <div class="perf-pillars-grid reveal">
+          <article class="perf-pillar">
+            <span class="perf-pillar__num">01 &middot; Live Acoustics</span>
+            <h3>Curated Stage Engineering</h3>
+            <p>Every vocalists&rsquo;, theatre troupe&rsquo;s, and band&rsquo;s showcase is matched with calibrated venue soundscapes.</p>
+          </article>
+          <article class="perf-pillar perf-pillar--accent">
+            <span class="perf-pillar__num">02 &middot; Zero Barrier</span>
+            <h3>Emerging &amp; Headliner Equity</h3>
+            <p>Campus debut acts share festival visibility right alongside touring collectives and cultural ensembles.</p>
+          </article>
+          <article class="perf-pillar">
+            <span class="perf-pillar__num">03 &middot; Direct Discovery</span>
+            <h3>One Click To Live Seats</h3>
+            <p>Every performer profile connects readers straight to their scheduled Event Detail Page and instant QR booking.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. Call For Talent CTA -->
+    <section class="perf-cta-sec" id="performer-apply">
+      <div class="festivo-container">
+        <div class="perf-apply-box reveal">
+          <span class="perf-apply-box__pill">Open Auditions &middot; Campus &amp; Indie Acts</span>
+          <h2 class="perf-apply-box__title">Step Onto a <span class="split-accent--on-dark">Festivo Stage.</span></h2>
+          <p class="perf-apply-box__sub">
+            Have a band, solo acoustic set, dance choreography troupe, or play ready? Connect with our artist curation team directly.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="contact.html" class="btn-festivo btn-festivo--ivory">Apply as Artist <i class="bi bi-arrow-right"></i></a>
+            <a href="calendar.html" class="btn-festivo btn-festivo--outline-light">Check Stage Dates</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="festivo-footer-mount"></div>
+  <div id="festivo-modals-mount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/performers.js"></script>
+</body>
+</html>
