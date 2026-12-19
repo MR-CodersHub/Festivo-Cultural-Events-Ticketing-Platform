@@ -128,7 +128,10 @@
 
 .ven-hero__inspect-pill:hover { background: #BBDBB4; color: #210B17; }
 
-@media (max-width: 980px) { .ven-hero__card { grid-template-columns: 1fr; min-height: auto; } }
+@media (max-width: 980px) {
+  .ven-hero__card { grid-template-columns: minmax(0, 1fr); min-height: auto; padding: 2.25rem 1.2rem; border-radius: 26px; }
+  .ven-hero__left, .ven-hero__stage { min-width: 0; }
+}
 
 /* Spotlight Venue */
 .ven-spotlight-sec { padding-block: clamp(4.25rem, 6.8vw, 6rem); background: var(--bg-soft); }

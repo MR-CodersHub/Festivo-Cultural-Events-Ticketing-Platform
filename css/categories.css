@@ -197,8 +197,15 @@
 .cat-hero__pic:hover img { transform: scale(1.06); }
 
 @media (max-width: 980px) {
-  .cat-hero__banner { grid-template-columns: 1fr; min-height: auto; }
-  .cat-hero__collage { height: 280px; }
+  .cat-hero__banner { grid-template-columns: minmax(0, 1fr); min-height: auto; padding: 2.25rem 1.2rem; border-radius: 26px; }
+  .cat-hero__left { min-width: 0; }
+  .cat-hero__collage { height: 260px; }
+}
+
+@media (max-width: 560px) {
+  .cat-hero__search { flex-wrap: wrap; border-radius: 20px; padding: 0.55rem 0.75rem; gap: 0.45rem; }
+  .cat-hero__search input { min-width: 140px; }
+  .cat-hero__search-btn { width: 100%; }
 }
 
 /* --------------------------------------------------------------------------

@@ -100,7 +100,8 @@
 }
 
 @media (max-width: 960px) {
-  .bk-hero__banner { grid-template-columns: 1fr; min-height: auto; }
+  .bk-hero__banner { grid-template-columns: minmax(0, 1fr); min-height: auto; padding: 2.25rem 1.2rem; border-radius: 26px; }
+  .bk-hero__left, .bk-pass-preview { min-width: 0; }
   .bk-stub { transform: none; }
 }
 

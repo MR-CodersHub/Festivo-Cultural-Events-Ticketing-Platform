@@ -640,14 +640,44 @@ h1, h2, h3, h4,
   .festivo-nav__shell {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
   }
   .festivo-nav__center,
+  .festivo-nav__cta,
   .festivo-nav__bookings,
-  .festivo-nav__profile {
+  .festivo-nav__profile,
+  .festivo-profile-wrap {
     display: none;
   }
   .festivo-burger {
     display: inline-flex;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .festivo-nav__shell {
+    gap: 0.45rem;
+  }
+  .festivo-brand-logo {
+    gap: 0.45rem;
+  }
+  .festivo-brand__img {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+  }
+  .festivo-brand-logo__name {
+    font-size: 1.28rem;
+  }
+  .festivo-brand-logo__sub {
+    font-size: 0.56rem;
+    letter-spacing: 0.14em;
+  }
+  .festivo-nav__actions {
+    gap: 0.45rem;
+    flex-shrink: 0;
   }
 }
 

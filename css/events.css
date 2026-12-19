@@ -127,7 +127,9 @@
 
 .ev-hero-center {
   text-align: center;
-  padding: clamp(1rem, 2.2vw, 2rem) clamp(0.5rem, 1.5vw, 1.25rem);
+  min-width: 0;
+  width: 100%;
+  padding: clamp(1rem, 2.2vw, 2rem) clamp(0.25rem, 1.5vw, 1.25rem);
 }
 
 .ev-hero__top-meta {
@@ -233,8 +235,19 @@
 }
 
 @media (max-width: 1020px) {
-  .ev-hero__banner { grid-template-columns: 1fr; min-height: auto; }
+  .ev-hero__banner { grid-template-columns: minmax(0, 1fr); min-height: auto; padding: 2.25rem 1.2rem; border-radius: 26px; }
   .ev-hero-thumb { display: none; }
+}
+
+@media (max-width: 560px) {
+  .ev-hero__search {
+    flex-wrap: wrap;
+    border-radius: 20px;
+    padding: 0.55rem 0.75rem;
+    gap: 0.45rem;
+  }
+  .ev-hero__search input { min-width: 140px; }
+  .ev-hero__search-btn { width: 100%; justify-content: center; }
 }
 
 /* --------------------------------------------------------------------------

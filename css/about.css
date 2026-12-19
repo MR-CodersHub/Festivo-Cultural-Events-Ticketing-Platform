@@ -198,12 +198,13 @@
 
 @media (max-width: 1060px) {
   .about-hero__banner {
-    grid-template-columns: 1fr;
-    padding-top: 2.25rem;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 2.25rem 1.25rem 1.5rem;
     min-height: auto;
+    border-radius: 26px;
   }
-  .about-hero__left { padding-bottom: 0.75rem; }
-  .about-hero__cutout { max-width: 560px; max-height: 440px; animation: none; }
+  .about-hero__left { padding-bottom: 0.75rem; min-width: 0; }
+  .about-hero__cutout { max-width: 100%; max-height: 400px; animation: none; }
 }
 
 /* --------------------------------------------------------------------------

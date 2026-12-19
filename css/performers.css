@@ -317,9 +317,12 @@
 }
 
 @media (max-width: 980px) {
-  .perf-hero__mid { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+  .perf-hero__card { padding: 2rem 1.15rem; border-radius: 26px; min-height: auto; }
+  .perf-hero__mid { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; }
+  .perf-hero__quote-box { min-width: 0; max-width: 100%; }
   .perf-stamp-group { justify-self: center; }
-  .perf-collage { grid-template-columns: 1fr; gap: 1.35rem; }
+  .perf-collage { grid-template-columns: minmax(0, 1fr); gap: 1.35rem; }
+  .perf-cluster { min-width: 0; }
   .perf-oval-center { margin-top: 0; order: -1; }
   .perf-mini { max-height: 150px; }
 }
